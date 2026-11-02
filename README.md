@@ -1,12 +1,12 @@
 <div align="center">
 
-  <h1>Hi there, I'm 喻志强 (yuzhiqiang1993)</h1>
+  <h1>Hi there, I'm yuzhiqiang1993 👋</h1>
 
   <p>
     <a href="https://github.com/yuzhiqiang1993" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-yuzhiqiang1993-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
     </a>
-    <a href="https://yuzhiqiang.blog.csdn.net/" target="_blank">
+    <a href="https://blog.csdn.net/yuzhiqiang_1993" target="_blank">
       <img src="https://img.shields.io/badge/CSDN-博客专栏-FC5531?style=flat-square&logo=c-s-d-n&logoColor=white" alt="CSDN"/>
     </a>
     <a href="mailto:zhiqiang.yu.xeon@gmail.com">
@@ -30,7 +30,7 @@
 
 平时主要使用 Kotlin 和 Java，重点关注 Android 性能调优、组件化架构演进与工程基建。对 Web 前后端技术略有涉猎，遇到混合开发或容器封装需求也能快速上手。
 
-近期积极将 AI 协同编程融入日常工作流，并在 AI 辅助下探索跨端桌面应用与提效工具（如在 AI 协作下探索 Go/React 桌面客户端研发）。业余时间在 CSDN 记录一些技术踩坑与架构思考。
+近期积极将 AI 协同编程融入日常工作流，并在 AI 辅助下探索跨端桌面应用与提效工具（如在 AI 协作下探索 Go/React 桌面客户端研发）。业余时间在 [CSDN 博客](https://blog.csdn.net/yuzhiqiang_1993) 记录一些技术踩坑与架构思考。
 
 ---
 
