@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h1>Hi there, I'm yuzhiqiang1993 👋</h1>
+  <h1>Hi there, I'm yuzhiqiang 👋</h1>
 
   <p>
     <a href="https://github.com/yuzhiqiang1993" target="_blank">
