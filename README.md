@@ -1,25 +1,21 @@
-![武汉长江大桥，江面上有只正在划水的小章](./wuhan.webp)
+![傍晚海边铁路与灯塔](./banner.webp)
 
-## 你好，我是 yuzhiqiang
+## Hi, I'm yuzhiqiang
 
-我在武汉做 Android 开发，写 Kotlin 和 Java。搜过「Android 扫一扫」的话，咱们可能在 [CSDN](https://blog.csdn.net/yuzhiqiang_1993/article/details/78292004) 见过。
+Android 开发，平时主要写 Kotlin 和 Java。最近业余在折腾 AI 编程工具，顺手写了些 Go 和 React。
 
-### 最近在做
+技术文章和踩坑笔记发在 [CSDN 博客](https://blog.csdn.net/yuzhiqiang_1993)。
 
-**[Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio)** · [下载最新版](https://github.com/yuzhiqiang1993/antigravity-studio/releases/latest) · [使用指南](https://yuzhiqiang1993.github.io/antigravity-studio/)
+### 主要项目
 
-上次改 bug 是在 IDE 里聊的，还是在命令行里？
+| 项目 | 说明 | Stars |
+| :--- | :--- | :---: |
+| [**zxing**](https://github.com/yuzhiqiang1993/zxing) | Android 二维码/条形码扫描库，基于 ZXing 优化了解码速度，支持自定义样式、闪光灯、相册识别和生成二维码。([博客](https://blog.csdn.net/yuzhiqiang_1993/article/details/78292004)) | [![Stars](https://img.shields.io/github/stars/yuzhiqiang1993/zxing?style=flat-square&label=%E2%98%85&color=24292f)](https://github.com/yuzhiqiang1993/zxing/stargazers) |
+| [**antigravity-studio**](https://github.com/yuzhiqiang1993/antigravity-studio) | Antigravity 桌面工具（Go + React），支持多账号自动切号、自带 Key 接第三方/本地模型、跨端会话管理和用量统计。([文档](https://yuzhiqiang1993.github.io/antigravity-studio/) · [下载](https://github.com/yuzhiqiang1993/antigravity-studio/releases/latest)) | [![Stars](https://img.shields.io/github/stars/yuzhiqiang1993/antigravity-studio?style=flat-square&label=%E2%98%85&color=24292f)](https://github.com/yuzhiqiang1993/antigravity-studio/stargazers) |
+| [**antigravity-themes**](https://github.com/yuzhiqiang1993/antigravity-themes) | Antigravity App 的日夜双模式主题库，带动态壁纸和输入框宠物。([在线预览](https://yuzhiqiang1993.github.io/antigravity-themes/)) | [![Stars](https://img.shields.io/github/stars/yuzhiqiang1993/antigravity-themes?style=flat-square&label=%E2%98%85&color=24292f)](https://github.com/yuzhiqiang1993/antigravity-themes/stargazers) |
+| [**bsdiff**](https://github.com/yuzhiqiang1993/bsdiff) | Android 增量更新库，通过 JNI 封装 bsdiff，支持 APK 差分包生成与合并。([博客](https://blog.csdn.net/yuzhiqiang_1993/article/details/121317195)) | [![Stars](https://img.shields.io/github/stars/yuzhiqiang1993/bsdiff?style=flat-square&label=%E2%98%85&color=24292f)](https://github.com/yuzhiqiang1993/bsdiff/stargazers) |
 
-我用 Go 和 React 写了个桌面工具，把 Antigravity App、IDE、CLI 和 VS Code 插件里的会话按项目归到一起。找对话不用挨个翻了，还能切换账号、接入本地模型，查每次对话用了多少 Token。
+### 其他
 
-封面上的[小章](https://yuzhiqiang1993.github.io/antigravity-themes/#antigravity-studio/light/home)来自 [Antigravity Themes](https://github.com/yuzhiqiang1993/antigravity-themes)。平时在输入框上划水，这回让它下了趟长江。
-
-### Android 组件和示例
-
-- **[zxing](https://github.com/yuzhiqiang1993/zxing)** 用相机扫二维码和条形码，也能从相册读图、生成二维码。
-- **[bsdiff](https://github.com/yuzhiqiang1993/bsdiff)** 用新旧 APK 生成补丁，在手机上用旧版 APK 和补丁合成新版。[实现过程](https://blog.csdn.net/yuzhiqiang_1993/article/details/121317195)
-- **[binding](https://github.com/yuzhiqiang1993/binding)** 封装 ViewBinding 和 DataBinding，在 Fragment 的视图销毁时自动释放引用。
-- **[mmkv](https://github.com/yuzhiqiang1993/mmkv)** 用 Kotlin 属性委托读写 MMKV，给属性赋值就能保存数据。
-- **[SecurityByAesAndRsa](https://github.com/yuzhiqiang1993/SecurityByAesAndRsa)** Android 上配合使用 AES 和 RSA 的示例。
-
-[技术博客](https://blog.csdn.net/yuzhiqiang_1993) · [给我发邮件](mailto:zhiqiang.yu.xeon@gmail.com)
+- [**SecurityByAesAndRsa**](https://github.com/yuzhiqiang1993/SecurityByAesAndRsa)：Android 端 AES 和 RSA 结合加密传输示例。
+- [**binding**](https://github.com/yuzhiqiang1993/binding) / [**mmkv**](https://github.com/yuzhiqiang1993/mmkv)：两个 Kotlin 委托小封装，用于 ViewBinding / DataBinding 自动解绑和 MMKV 读写。
